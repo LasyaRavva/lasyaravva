@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Technical Stack — Lasya Ravva">
+  <defs>
+    <linearGradient id="tsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C0B0A" />
+      <stop offset="100%" stop-color="#15120F" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="20" fill="url(#tsBg)" />
+  <rect x="1" y="1" width="1198" height="318" rx="19" fill="none" stroke="#F2ECE1" stroke-opacity="0.12" stroke-width="1.5" />
+
+  <text x="600" y="44" text-anchor="middle" fill="#F2ECE1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="21" font-weight="700" letter-spacing="0.5">
+    Technical Stack &amp; Engineering Toolkit
+  </text>
+  <line x1="48" y1="64" x2="1152" y2="64" stroke="#F2ECE1" stroke-opacity="0.08" />
+
+  <!-- Column 1: Languages -->
+  <g transform="translate(46, 86)">
+    <rect width="260" height="202" rx="14" fill="#171411" stroke="#E06A43" stroke-opacity="0.4" />
+    <text x="20" y="30" fill="#E06A43" font-family="ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1.4">01 // LANGUAGES</text>
+    <line x1="20" y1="44" x2="240" y2="44" stroke="#E06A43" stroke-opacity="0.2" />
+    <text x="20" y="74" fill="#F2ECE1" font-family="-apple-system, sans-serif" font-size="14.5" font-weight="600">JavaScript (ES2022+)</text>
+    <text x="20" y="102" fill="#D5CBBF" font-family="-apple-system, sans-serif" font-size="14">Java</text>
+    <text x="20" y="130" fill="#D5CBBF" font-family="-apple-system, sans-serif" font-size="14">Python (Basic)</text>
+    <text x="20" y="158" fill="#D5CBBF" font-family="-apple-system, sans-serif" font-size="14">HTML5 &amp; CSS3</text>
+    <text x="20" y="186" fill="#A89E91" font-family="ui-monospace, monospace" font-size="12">Async / Await · DOM</text>
+  </g>
+
+  <!-- Column 2: Frameworks & UI -->
+  <g transform="translate(330, 86)">
+    <rect width="260" height="202" rx="14" fill="#171411" stroke="#7BB09A" stroke-opacity="0.4" />
+    <text x="20" y="30" fill="#7BB09A" font-family="ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1.4">02 // FRAMEWORKS</text>
+    <line x1="20" y1="44" x2="240" y2="44" stroke="#7BB09A" stroke-opacity="0.2" />
+    <text x="20" y="74" fill="#F2ECE1" font-family="-apple-system, sans-serif" font-size="14.5" font-weight="600">React.js (Hooks &amp; Context)</text>
+    <text x="20" y="102" fill="#D5CBBF" font-family="-apple-system, sans-serif" font-size="14">Node.js</text>
+    <text x="20" y="130" fill="#D5CBBF" font-family="-apple-system, sans-serif" font-size="14">Express.js</text>
+    <text x="20" y="158" fill="#D5CBBF" font-family="-apple-system, sans-serif" font-size="14">Tailwind CSS · Vite</text>
+    <text x="20" y="186" fill="#A89E91" font-family="ui-monospace, monospace" font-size="12">Code Splitting · Lazy Load</text>
+  </g>
+
+  <!-- Column 3: Databases & Auth -->
+  <g transform="translate(614, 86)">
+    <rect width="260" height="202" rx="14" fill="#171411" stroke="#DFB976" stroke-opacity="0.4" />
+    <text x="20" y="30" fill="#DFB976" font-family="ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1.4">03 // DATA &amp; AUTH</text>
+    <line x1="20" y1="44" x2="240" y2="44" stroke="#DFB976" stroke-opacity="0.2" />
+    <text x="20" y="74" fill="#F2ECE1" font-family="-apple-system, sans-serif" font-size="14.5" font-weight="600">PostgreSQL · MySQL</text>
+    <text x="20" y="102" fill="#D5CBBF" font-family="-apple-system, sans-serif" font-size="14">MongoDB · Supabase</text>
+    <text x="20" y="130" fill="#D5CBBF" font-family="-apple-system, sans-serif" font-size="14">JWT &amp; RBAC Security</text>
+    <text x="20" y="158" fill="#D5CBBF" font-family="-apple-system, sans-serif" font-size="14">REST API Versioning</text>
+    <text x="20" y="186" fill="#A89E91" font-family="ui-monospace, monospace" font-size="12">Stripe Webhooks · SQL Tuning</text>
+  </g>
+
+  <!-- Column 4: Cloud & Workflow -->
+  <g transform="translate(898, 86)">
+    <rect width="256" height="202" rx="14" fill="#171411" stroke="#F2ECE1" stroke-opacity="0.24" />
+    <text x="20" y="30" fill="#F2ECE1" font-family="ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1.4">04 // CLOUD &amp; OPS</text>
+    <line x1="20" y1="44" x2="236" y2="44" stroke="#F2ECE1" stroke-opacity="0.14" />
+    <text x="20" y="74" fill="#F2ECE1" font-family="-apple-system, sans-serif" font-size="14.5" font-weight="600">Vercel &amp; Render</text>
+    <text x="20" y="102" fill="#D5CBBF" font-family="-apple-system, sans-serif" font-size="14">Git &amp; GitHub (PR Reviews)</text>
+    <text x="20" y="130" fill="#D5CBBF" font-family="-apple-system, sans-serif" font-size="14">Postman &amp; VS Code</text>
+    <text x="20" y="158" fill="#D5CBBF" font-family="-apple-system, sans-serif" font-size="14">CI/CD &amp; System Design</text>
+    <text x="20" y="186" fill="#A89E91" font-family="ui-monospace, monospace" font-size="12">Cross-Functional Shipping</text>
+  </g>
+</svg>

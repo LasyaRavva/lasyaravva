@@ -1,0 +1,44 @@
+name: Update GitHub Stats SVG
+
+on:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - "assets/github-stats.svg"
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Generate Nocturne GitHub Stats SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: node scripts/generate-stats.mjs
+
+      - name: Commit updated stats SVG
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain assets/github-stats.svg)" ]; then
+            git add assets/github-stats.svg
+            git commit -m "chore: update GitHub analytics SVG"
+            git push
+          else
+            echo "No changes to assets/github-stats.svg"
+          fi

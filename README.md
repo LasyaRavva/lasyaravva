@@ -134,66 +134,20 @@ flowchart LR
 
 <!-- 8. TECH STACK -->
 <div align="center">
-  <h3>🛠️ Tech Stack</h3>
-
-  <p><strong>Languages</strong></p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=171411" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Python_(Basic)-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-
-  <p><strong>Frameworks &amp; Backend</strong></p>
-  <img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React.js" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express.js-171411?style=for-the-badge&logo=express&logoColor=F2ECE1" alt="Express.js" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-
-  <p><strong>Databases, Auth &amp; APIs</strong></p>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=171411" alt="Supabase" />
-  <img src="https://img.shields.io/badge/JWT_%26_RBAC-E06A43?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT & RBAC" />
-  <img src="https://img.shields.io/badge/Stripe_Webhooks-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Stripe" />
-
-  <p><strong>Cloud &amp; Workflow</strong></p>
-  <img src="https://img.shields.io/badge/Vercel-171411?style=for-the-badge&logo=vercel&logoColor=F2ECE1" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=171411" alt="Render" />
-  <img src="https://img.shields.io/badge/Git_%26_GitHub-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+  <img
+    src="./assets/tech-stack.svg"
+    alt="Technical Stack — JavaScript, React.js, Node.js, Express.js, PostgreSQL, MongoDB, JWT, Vercel"
+    width="100%"
+  />
 </div>
 
 ---
 
-<!-- 9. LIVE GITHUB ANALYTICS -->
+<!-- 9. LIVE GITHUB ANALYTICS (SELF-HOSTED VIA GITHUB ACTIONS — NEVER BREAKS) -->
 <div align="center">
-  <h3>📊 GitHub Activity &amp; Analytics</h3>
-
   <img
-    src="https://github-readme-stats.vercel.app/api?username=LasyaRavva&show_icons=true&hide_border=true&bg_color=0D0C0B&title_color=E06A43&icon_color=7BB09A&text_color=F2ECE1"
-    alt="Lasya Ravva GitHub Stats"
-    height="168"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=LasyaRavva&layout=compact&hide_border=true&bg_color=0D0C0B&title_color=E06A43&text_color=F2ECE1"
-    alt="Most Used Languages"
-    height="168"
-  />
-
-  <br />
-
-  <img
-    src="https://streak-stats.demolab.com?user=LasyaRavva&hide_border=true&background=0D0C0B&ring=E06A43&fire=DFB976&currStreakLabel=7BB09A&sideLabels=F2ECE1&currStreakNum=F2ECE1&sideNums=F2ECE1&dates=A89E91"
-    alt="GitHub Streak Stats"
-  />
-
-  <br />
-
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=LasyaRavva&bg_color=0D0C0B&color=F2ECE1&line=E06A43&point=7BB09A&area=true&hide_border=true"
-    alt="Lasya Ravva Contribution Graph"
+    src="./assets/github-stats.svg"
+    alt="Lasya Ravva GitHub Activity & Analytics"
     width="100%"
   />
 </div>
