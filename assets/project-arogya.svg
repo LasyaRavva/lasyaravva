@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 185" width="1200" height="185" role="img" aria-label="Arogya Adarsh — Organic Wellness E-Commerce Platform">
+  <defs>
+    <linearGradient id="p1Bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E1411" />
+      <stop offset="100%" stop-color="#14201B" />
+    </linearGradient>
+    <radialGradient id="p1Glow" cx="12%" cy="50%" r="35%">
+      <stop offset="0%" stop-color="#7BB09A" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#0E1411" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="185" rx="18" fill="url(#p1Bg)" />
+  <rect width="1200" height="185" rx="18" fill="url(#p1Glow)" />
+  <rect x="1" y="1" width="1198" height="183" rx="17" fill="none" stroke="#7BB09A" stroke-opacity="0.4" stroke-width="1.4" />
+
+  <!-- Left Generative Artwork Box -->
+  <g transform="translate(26, 26)">
+    <rect width="133" height="133" rx="16" fill="#0B110E" stroke="#7BB09A" stroke-opacity="0.35" />
+    <circle cx="66.5" cy="66.5" r="42" fill="none" stroke="#7BB09A" stroke-opacity="0.35" stroke-dasharray="4 5" />
+    <circle cx="66.5" cy="66.5" r="24" fill="#7BB09A" fill-opacity="0.16" stroke="#DFB976" stroke-opacity="0.65" />
+    <path d="M66.5 42 C78 52, 78 72, 66.5 88 C55 72, 55 52, 66.5 42 Z" fill="#7BB09A" fill-opacity="0.85" />
+    <circle cx="66.5" cy="66.5" r="4" fill="#F2ECE1" />
+  </g>
+
+  <!-- Project Details -->
+  <text x="184" y="48" fill="#7BB09A" font-family="ui-monospace, monospace" font-size="11.5" letter-spacing="1.6">
+    01 // CLIENT INTERNSHIP PROJECT · 2026 · LIVE PRODUCTION
+  </text>
+  <text x="184" y="84" fill="#F2ECE1" font-family="Georgia, serif" font-size="28" font-weight="400">
+    Arogya Adarsh
+  </text>
+  <text x="184" y="114" fill="#B8AEA2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5">
+    Organic wellness e-commerce storefront with category search, cart, wishlist, checkout, order tracking &amp; editorial blog.
+  </text>
+
+  <!-- Stack Pills -->
+  <g transform="translate(184, 132)" font-family="ui-monospace, monospace" font-size="11.5">
+    <rect x="0" y="0" width="66" height="24" rx="12" fill="#172720" stroke="#7BB09A" stroke-opacity="0.45" />
+    <text x="33" y="16" text-anchor="middle" fill="#F2ECE1">React</text>
+
+    <rect x="76" y="0" width="60" height="24" rx="12" fill="#172720" stroke="#7BB09A" stroke-opacity="0.45" />
+    <text x="106" y="16" text-anchor="middle" fill="#F2ECE1">Vite</text>
+
+    <rect x="146" y="0" width="78" height="24" rx="12" fill="#172720" stroke="#7BB09A" stroke-opacity="0.45" />
+    <text x="185" y="16" text-anchor="middle" fill="#F2ECE1">Express</text>
+
+    <rect x="234" y="0" width="102" height="24" rx="12" fill="#172720" stroke="#DFB976" stroke-opacity="0.5" />
+    <text x="285" y="16" text-anchor="middle" fill="#DFB976">PostgreSQL</text>
+  </g>
+
+  <!-- Right Live Pill -->
+  <g transform="translate(1010, 70)">
+    <rect width="156" height="44" rx="22" fill="#7BB09A" />
+    <text x="78" y="27" text-anchor="middle" fill="#0D0C0B" font-family="ui-monospace, monospace" font-size="13" font-weight="700">
+      LIVE DEMO ↗
+    </text>
+  </g>
+</svg>

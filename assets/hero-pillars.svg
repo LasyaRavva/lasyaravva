@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Lasya Ravva — Full Stack Web Developer">
+  <defs>
+    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0A09" />
+      <stop offset="50%" stop-color="#14110E" />
+      <stop offset="100%" stop-color="#0E0D0C" />
+    </linearGradient>
+    <radialGradient id="topGlow" cx="50%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#E06A43" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="#DFB976" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0B0A09" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="leftGlow" cx="15%" cy="85%" r="40%">
+      <stop offset="0%" stop-color="#7BB09A" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#0B0A09" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="copperGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E06A43" />
+      <stop offset="100%" stop-color="#DFB976" />
+    </linearGradient>
+    <linearGradient id="sageGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7BB09A" />
+      <stop offset="100%" stop-color="#A8D8C2" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DFB976" />
+      <stop offset="100%" stop-color="#F2ECE1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect width="1200" height="420" rx="20" fill="url(#heroBg)" />
+  <rect width="1200" height="420" rx="20" fill="url(#topGlow)" />
+  <rect width="1200" height="420" rx="20" fill="url(#leftGlow)" />
+  <rect x="1" y="1" width="1198" height="418" rx="19" fill="none" stroke="#F2ECE1" stroke-opacity="0.12" stroke-width="1.5" />
+
+  <!-- Subtle Grid Dots / Lines -->
+  <g stroke="#F2ECE1" stroke-opacity="0.04" stroke-width="1">
+    <line x1="0" y1="158" x2="1200" y2="158" />
+    <line x1="300" y1="158" x2="300" y2="420" />
+    <line x1="600" y1="158" x2="600" y2="420" />
+    <line x1="900" y1="158" x2="900" y2="420" />
+  </g>
+
+  <!-- Centered Hero Identity -->
+  <text x="600" y="68" text-anchor="middle" fill="#F2ECE1" font-family="Georgia, 'Times New Roman', serif" font-size="52" letter-spacing="5">
+    LASYA RAVVA
+  </text>
+  <text x="600" y="102" text-anchor="middle" fill="#A89E91" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" letter-spacing="4.5">
+    FULL STACK WEB DEVELOPER  ·  MERN &amp; POSTGRESQL
+  </text>
+
+  <!-- Decorative Accent Rule -->
+  <rect x="470" y="122" width="260" height="2.5" rx="1.25" fill="url(#copperGrad)" opacity="0.85" />
+  <circle cx="600" cy="123" r="4.5" fill="#F2ECE1">
+    <animate attributeName="opacity" values="1;0.4;1" dur="2.8s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- 4 Pillar Cards -->
+  <!-- Card 1: Visys Cloud -->
+  <g transform="translate(46, 178)">
+    <rect width="260" height="202" rx="16" fill="#171411" stroke="#E06A43" stroke-opacity="0.48" stroke-width="1.4" />
+    <rect x="0" y="0" width="260" height="4" rx="2" fill="url(#copperGrad)" />
+    <circle cx="130" cy="56" r="26" fill="#E06A43" fill-opacity="0.14" stroke="#E06A43" stroke-opacity="0.45" />
+    <text x="130" y="62" text-anchor="middle" fill="#E06A43" font-family="ui-monospace, monospace" font-size="16" font-weight="700">VC</text>
+    <text x="130" y="114" text-anchor="middle" fill="#F2ECE1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15.5" font-weight="700" letter-spacing="1.2">VISYS CLOUD</text>
+    <text x="130" y="138" text-anchor="middle" fill="#A89E91" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">Software Dev Intern</text>
+    <rect x="44" y="156" width="172" height="26" rx="13" fill="#241914" stroke="#E06A43" stroke-opacity="0.35" />
+    <text x="130" y="173" text-anchor="middle" fill="#E06A43" font-family="ui-monospace, monospace" font-size="11.5" font-weight="600">~40% Faster NDA</text>
+  </g>
+
+  <!-- Card 2: Webstack Academy -->
+  <g transform="translate(330, 178)">
+    <rect width="260" height="202" rx="16" fill="#171411" stroke="#7BB09A" stroke-opacity="0.48" stroke-width="1.4" />
+    <rect x="0" y="0" width="260" height="4" rx="2" fill="url(#sageGrad)" />
+    <circle cx="130" cy="56" r="26" fill="#7BB09A" fill-opacity="0.14" stroke="#7BB09A" stroke-opacity="0.45" />
+    <text x="130" y="62" text-anchor="middle" fill="#7BB09A" font-family="ui-monospace, monospace" font-size="16" font-weight="700">&lt;/&gt;</text>
+    <text x="130" y="114" text-anchor="middle" fill="#F2ECE1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15.5" font-weight="700" letter-spacing="1.2">WEBSTACK</text>
+    <text x="130" y="138" text-anchor="middle" fill="#A89E91" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">MERN Stack Intern</text>
+    <rect x="44" y="156" width="172" height="26" rx="13" fill="#13211C" stroke="#7BB09A" stroke-opacity="0.35" />
+    <text x="130" y="173" text-anchor="middle" fill="#7BB09A" font-family="ui-monospace, monospace" font-size="11.5" font-weight="600">~20% API Speedup</text>
+  </g>
+
+  <!-- Card 3: Masai School -->
+  <g transform="translate(614, 178)">
+    <rect width="260" height="202" rx="16" fill="#171411" stroke="#DFB976" stroke-opacity="0.48" stroke-width="1.4" />
+    <rect x="0" y="0" width="260" height="4" rx="2" fill="url(#goldGrad)" />
+    <circle cx="130" cy="56" r="26" fill="#DFB976" fill-opacity="0.14" stroke="#DFB976" stroke-opacity="0.45" />
+    <text x="130" y="62" text-anchor="middle" fill="#DFB976" font-family="ui-monospace, monospace" font-size="16" font-weight="700">M★</text>
+    <text x="130" y="114" text-anchor="middle" fill="#F2ECE1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15.5" font-weight="700" letter-spacing="1.2">MASAI SCHOOL</text>
+    <text x="130" y="138" text-anchor="middle" fill="#A89E91" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">Empower Her S2</text>
+    <rect x="44" y="156" width="172" height="26" rx="13" fill="#231D12" stroke="#DFB976" stroke-opacity="0.35" />
+    <text x="130" y="173" text-anchor="middle" fill="#DFB976" font-family="ui-monospace, monospace" font-size="11.5" font-weight="600">Full-Stack Fellow</text>
+  </g>
+
+  <!-- Card 4: B.Tech CSE -->
+  <g transform="translate(898, 178)">
+    <rect width="256" height="202" rx="16" fill="#171411" stroke="#F2ECE1" stroke-opacity="0.28" stroke-width="1.4" />
+    <rect x="0" y="0" width="256" height="4" rx="2" fill="#F2ECE1" fill-opacity="0.6" />
+    <circle cx="128" cy="56" r="26" fill="#F2ECE1" fill-opacity="0.09" stroke="#F2ECE1" stroke-opacity="0.32" />
+    <text x="128" y="62" text-anchor="middle" fill="#F2ECE1" font-family="Georgia, serif" font-size="16" font-weight="700">CS</text>
+    <text x="128" y="114" text-anchor="middle" fill="#F2ECE1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15.5" font-weight="700" letter-spacing="1.2">N.B.K.R.I.S.T</text>
+    <text x="128" y="138" text-anchor="middle" fill="#A89E91" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">B.Tech CSE (2022–26)</text>
+    <rect x="42" y="156" width="172" height="26" rx="13" fill="#221E1A" stroke="#F2ECE1" stroke-opacity="0.25" />
+    <text x="128" y="173" text-anchor="middle" fill="#F2ECE1" font-family="ui-monospace, monospace" font-size="11.5" font-weight="600">8.4 / 10.0 CGPA</text>
+  </g>
+</svg>
