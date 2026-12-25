@@ -167,3 +167,41 @@ flowchart LR
     <img src="./assets/closing-banner.svg" alt="Design. Engineer. Ship. — Lasya Ravva" width="100%" />
   </a>
 </div>
+
+---
+
+<details>
+<summary>⚙️ <strong>For Developers: Quick Start, Usage &amp; Auto-Stats Setup</strong> (Click to expand)</summary>
+
+This profile repository includes a zero-dependency Node.js SVG generator (`scripts/generate-stats.mjs`) and a GitHub Actions workflow (`.github/workflows/update-stats.yml`) that keeps `assets/github-stats.svg` updated automatically.
+
+### Quick Start
+
+**Prerequisites:** `Node.js >= 20` and `Git`.
+
+```bash
+git clone https://github.com/LasyaRavva/LasyaRavva.git
+cd LasyaRavva
+node scripts/generate-stats.mjs
+```
+
+### Usage
+
+Generate or refresh `assets/github-stats.svg` locally for any GitHub handle:
+
+```bash
+GITHUB_USERNAME="LasyaRavva" node scripts/generate-stats.mjs
+```
+
+### Configuration
+
+| Variable | Required | Purpose |
+| :--- | :--- | :--- |
+| `GITHUB_USERNAME` | Optional | Target GitHub handle (defaults to `github.repository_owner` in Actions or `LasyaRavva` locally) |
+| `GITHUB_TOKEN` | Optional (Auto in Actions) | Enables GraphQL queries for 1-year commit, PR, streak, and 26-week heatmap data; falls back to REST API if omitted |
+
+### License
+
+Distributed under the **MIT License**. See [`LICENSE`](./LICENSE) for details.
+
+</details>
